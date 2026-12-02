@@ -61,6 +61,8 @@
 - [SDKs and Libraries](https://github.com/topics/gemini-api)
 - [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli)
 - [Gemini Apps & Templates](https://github.com/AbdooMohamedd/Awesome-Gemini-Apps)
+- [Chat2Local](https://github.com/umbrellayusan/Chat2Local) - Open-source browser extension and zero-dependency Python 3.10+ local sandbox (127.0.0.1) bridging web Gemini (plus ChatGPT, Claude, DeepSeek) to locked local repositories.
+
 
 ---
 
